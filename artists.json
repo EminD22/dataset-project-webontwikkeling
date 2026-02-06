@@ -1,0 +1,192 @@
+[
+  {
+    "id": "ART-001",
+    "name": "Ye",
+    "description": "An American rapper, producer, and designer considered one of the most influential artists of modern music.",
+    "age": 48,
+    "isActive": true,
+    "birthDate": "1977-06-08",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/ye.jpg",
+    "genre": "Hip-Hop",
+    "skills": ["Music Production", "Fashion Design", "Creative Direction"],
+    "collective": {
+      "id": "COL-001",
+      "name": "GOOD Music",
+      "type": "Imprint / Collective",
+      "foundedYear": 2004,
+      "founder": "Ye",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/goodmusic.jpg"
+    }
+  },
+  {
+    "id": "ART-002",
+    "name": "Travis Scott",
+    "description": "An American rapper known for his dark, atmospheric sound and high-energy live performances.",
+    "age": 34,
+    "isActive": true,
+    "birthDate": "1991-04-30",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/travis-scott.jpg",
+    "genre": "Trap / Hip-Hop",
+    "skills": ["Rapping", "Music Production", "Creative Direction"],
+    "collective": {
+      "id": "COL-002",
+      "name": "Cactus Jack",
+      "type": "Creative Collective",
+      "foundedYear": 2017,
+      "founder": "Travis Scott",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/cactusjack.jpg"
+    }
+  },
+  {
+    "id": "ART-003",
+    "name": "Future",
+    "description": "An American rapper credited with shaping the melodic trap sound of the 2010s.",
+    "age": 42,
+    "isActive": true,
+    "birthDate": "1983-11-20",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/future.jpg",
+    "genre": "Trap",
+    "skills": ["Songwriting", "Rapping", "Music Production"],
+    "collective": {
+      "id": "COL-003",
+      "name": "Freebandz",
+      "type": "Imprint / Collective",
+      "foundedYear": 2011,
+      "founder": "Future",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/freebandz.jpg"
+    }
+  },
+  {
+    "id": "ART-004",
+    "name": "A$AP Rocky",
+    "description": "An American rapper and fashion icon associated with the A$AP Mob.",
+    "age": 37,
+    "isActive": true,
+    "birthDate": "1988-10-03",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/asap-rocky.jpg",
+    "genre": "Hip-Hop",
+    "skills": ["Rapping", "Fashion Design", "Photography"],
+    "collective": {
+      "id": "COL-004",
+      "name": "A$AP Mob",
+      "type": "Hip-Hop Collective",
+      "foundedYear": 2006,
+      "founder": "A$AP Yams",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/asapmob.jpg"
+    }
+  },
+  {
+    "id": "ART-005",
+    "name": "Playboi Carti",
+    "description": "An experimental trap artist known for minimalist vocals and punk-inspired aesthetics.",
+    "age": 29,
+    "isActive": true,
+    "birthDate": "1996-09-13",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/carti.jpg",
+    "genre": "Experimental Trap",
+    "skills": ["Rapping", "Performing", "Fashion"],
+    "collective": {
+      "id": "COL-005",
+      "name": "Opium",
+      "type": "Creative Collective",
+      "foundedYear": 2019,
+      "founder": "Playboi Carti",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/opium.jpg"
+    }
+  },
+  {
+    "id": "ART-006",
+    "name": "Kendrick Lamar",
+    "description": "A Pulitzer Prize-winning rapper known for complex storytelling and social commentary.",
+    "age": 38,
+    "isActive": true,
+    "birthDate": "1987-06-17",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/kendricklamar.jpg",
+    "genre": "Hip-Hop",
+    "skills": ["Lyricism", "Storytelling", "Music Production"],
+    "collective": {
+      "id": "COL-006",
+      "name": "pgLang",
+      "type": "Creative Company",
+      "foundedYear": 2020,
+      "founder": "Kendrick Lamar",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/pglang.jpg"
+    }
+  },
+  {
+    "id": "ART-007",
+    "name": "Drake",
+    "description": "A Canadian rapper and singer who became one of the most commercially successful artists of all time.",
+    "age": 39,
+    "isActive": true,
+    "birthDate": "1986-10-24",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/drake.jpg",
+    "genre": "Hip-Hop / R&B",
+    "skills": ["Rapping", "Singing", "Songwriting"],
+    "collective": {
+      "id": "COL-007",
+      "name": "October's Very Own",
+      "type": "Creative Collective",
+      "foundedYear": 2012,
+      "founder": "Drake",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/ovo.jpg"
+    }
+  },
+  {
+    "id": "ART-008",
+    "name": "J. Cole",
+    "description": "An American rapper known for introspective lyrics and self-produced music.",
+    "age": 40,
+    "isActive": true,
+    "birthDate": "1985-01-28",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/jcole.jpg",
+    "genre": "Hip-Hop",
+    "skills": ["Rapping", "Producing", "Writing"],
+    "collective": {
+      "id": "COL-008",
+      "name": "Dreamville",
+      "type": "Hip-Hop Collective",
+      "foundedYear": 2007,
+      "founder": "J. Cole",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/dreamville.jpg"
+    }
+  },
+  {
+    "id": "ART-009",
+    "name": "Lil Wayne",
+    "description": "An American rapper widely regarded as one of the most influential figures in hip-hop.",
+    "age": 43,
+    "isActive": true,
+    "birthDate": "1982-09-27",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/lilwayne.jpg",
+    "genre": "Hip-Hop",
+    "skills": ["Rapping", "Songwriting", "Performing"],
+    "collective": {
+      "id": "COL-009",
+      "name": "Young Money",
+      "type": "Hip-Hop Collective",
+      "foundedYear": 2005,
+      "founder": "Lil Wayne",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/youngmoney.jpg"
+    }
+  },
+  {
+    "id": "ART-010",
+    "name": "21 Savage",
+    "description": "A British-American rapper known for his cold delivery and street-oriented storytelling.",
+    "age": 33,
+    "isActive": true,
+    "birthDate": "1992-10-22",
+    "imageUrl": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/21savage.jpg",
+    "genre": "Trap",
+    "skills": ["Rapping", "Songwriting"],
+    "collective": {
+      "id": "COL-010",
+      "name": "Slaughter Gang",
+      "type": "Hip-Hop Collective",
+      "foundedYear": 2015,
+      "founder": "21 Savage",
+      "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/slaughtergang.jpg"
+    }
+  }
+]

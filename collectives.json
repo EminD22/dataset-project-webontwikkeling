@@ -1,0 +1,82 @@
+[
+  {
+    "id": "COL-001",
+    "name": "GOOD Music",
+    "type": "Imprint / Collective",
+    "foundedYear": 2004,
+    "founder": "Ye",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/goodmusic.jpg"
+  },
+  {
+    "id": "COL-002",
+    "name": "Cactus Jack",
+    "type": "Creative Collective",
+    "foundedYear": 2017,
+    "founder": "Travis Scott",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/cactusjack.jpg"
+  },
+  {
+    "id": "COL-003",
+    "name": "Freebandz",
+    "type": "Imprint / Collective",
+    "foundedYear": 2011,
+    "founder": "Future",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/freebandz.jpg"
+  },
+  {
+    "id": "COL-004",
+    "name": "A$AP Mob",
+    "type": "Hip-Hop Collective",
+    "foundedYear": 2006,
+    "founder": "A$AP Yams",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/asapmob.jpg"
+  },
+  {
+    "id": "COL-005",
+    "name": "Opium",
+    "type": "Creative Collective",
+    "foundedYear": 2019,
+    "founder": "Playboi Carti",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/opium.jpg"
+  },
+  {
+    "id": "COL-006",
+    "name": "pgLang",
+    "type": "Creative Company",
+    "foundedYear": 2020,
+    "founder": "Kendrick Lamar",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/pglang.jpg"
+  },
+  {
+    "id": "COL-007",
+    "name": "October's Very Own",
+    "type": "Creative Collective",
+    "foundedYear": 2012,
+    "founder": "Drake",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/ovo.jpg"
+  },
+  {
+    "id": "COL-008",
+    "name": "Dreamville",
+    "type": "Hip-Hop Collective",
+    "foundedYear": 2007,
+    "founder": "J. Cole",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/dreamville.jpg"
+  },
+  {
+    "id": "COL-009",
+    "name": "Young Money",
+    "type": "Hip-Hop Collective",
+    "foundedYear": 2005,
+    "founder": "Lil Wayne",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/youngmoney.jpg"
+  },
+  {
+    "id": "COL-010",
+    "name": "Slaughter Gang",
+    "type": "Hip-Hop Collective",
+    "foundedYear": 2015,
+    "founder": "21 Savage",
+    "collectiveImage": "https://raw.githubusercontent.com/EminD22/dataset-project-webontwikkeling/refs/heads/main/images/slaughtergang.jpg"
+  }
+]
