@@ -1,0 +1,72 @@
+[
+  {
+    "id": "COL-001",
+    "name": "GOOD Music",
+    "type": "Imprint / Collective",
+    "foundedYear": 2004,
+    "founder": "Ye"
+  },
+  {
+    "id": "COL-002",
+    "name": "Cactus Jack",
+    "type": "Creative Collective",
+    "foundedYear": 2017,
+    "founder": "Travis Scott"
+  },
+  {
+    "id": "COL-003",
+    "name": "Freebandz",
+    "type": "Imprint / Collective",
+    "foundedYear": 2011,
+    "founder": "Future"
+  },
+  {
+    "id": "COL-004",
+    "name": "A$AP Mob",
+    "type": "Hip-Hop Collective",
+    "foundedYear": 2006,
+    "founder": "A$AP Yams"
+  },
+  {
+    "id": "COL-005",
+    "name": "Opium",
+    "type": "Creative Collective",
+    "foundedYear": 2019,
+    "founder": "Playboi Carti"
+  },
+  {
+    "id": "COL-006",
+    "name": "pgLang",
+    "type": "Creative Company",
+    "foundedYear": 2020,
+    "founder": "Kendrick Lamar"
+  },
+  {
+    "id": "COL-007",
+    "name": "October's Very Own",
+    "type": "Creative Collective",
+    "foundedYear": 2012,
+    "founder": "Drake"
+  },
+  {
+    "id": "COL-008",
+    "name": "Dreamville",
+    "type": "Hip-Hop Collective",
+    "foundedYear": 2007,
+    "founder": "J. Cole"
+  },
+  {
+    "id": "COL-009",
+    "name": "Young Money",
+    "type": "Hip-Hop Collective",
+    "foundedYear": 2005,
+    "founder": "Lil Wayne"
+  },
+  {
+    "id": "COL-010",
+    "name": "Slaughter Gang",
+    "type": "Hip-Hop Collective",
+    "foundedYear": 2015,
+    "founder": "21 Savage"
+  }
+]
